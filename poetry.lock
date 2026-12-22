@@ -1371,7 +1371,7 @@ version = "2.9.10"
 description = "psycopg2 - Python-PostgreSQL Database Adapter"
 optional = false
 python-versions = ">=3.8"
-groups = ["main", "dev"]
+groups = ["main"]
 files = [
     {file = "psycopg2-binary-2.9.10.tar.gz", hash = "sha256:4b3df0e6990aa98acda57d983942eff13d824135fe2250e6522edaa782a06de2"},
     {file = "psycopg2_binary-2.9.10-cp310-cp310-macosx_12_0_x86_64.whl", hash = "sha256:0ea8e3d0ae83564f2fc554955d327fa081d065c8ca5cc6d2abb643e2c9c1200f"},
@@ -1996,7 +1996,7 @@ version = "2.0.41"
 description = "Database Abstraction Library"
 optional = false
 python-versions = ">=3.7"
-groups = ["main", "dev"]
+groups = ["main"]
 files = [
     {file = "SQLAlchemy-2.0.41-cp37-cp37m-macosx_10_9_x86_64.whl", hash = "sha256:6854175807af57bdb6425e47adbce7d20a4d79bbfd6f6d6519cd10bb7109a7f8"},
     {file = "SQLAlchemy-2.0.41-cp37-cp37m-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:05132c906066142103b83d9c250b60508af556982a385d96c4eaa9fb9720ac2b"},
@@ -2159,37 +2159,6 @@ sftp = ["cryptography"]
 test-module-import = ["httpx"]
 trino = ["trino"]
 weaviate = ["weaviate-client (>=4.5.4,<5.0.0)"]
-
-[[package]]
-name = "testcontainers-core"
-version = "0.0.1rc1"
-description = "Core component of testcontainers-python."
-optional = false
-python-versions = ">=3.7"
-groups = ["dev"]
-files = [
-    {file = "testcontainers_core-0.0.1rc1-py3-none-any.whl", hash = "sha256:69a8bf2ddb52ac2d03c26401b12c70db0453cced40372ad783d6dce417e52095"},
-]
-
-[package.dependencies]
-docker = ">=4.0.0"
-wrapt = "*"
-
-[[package]]
-name = "testcontainers-postgres"
-version = "0.0.1rc1"
-description = "PostgreSQL component of testcontainers-python."
-optional = false
-python-versions = ">=3.7"
-groups = ["dev"]
-files = [
-    {file = "testcontainers_postgres-0.0.1rc1-py3-none-any.whl", hash = "sha256:1bd0afcff2c236c08ffbf3e4926e713d8c58e20df82c31e62fb9cca70582fd5a"},
-]
-
-[package.dependencies]
-psycopg2-binary = "*"
-sqlalchemy = "*"
-testcontainers-core = "*"
 
 [[package]]
 name = "tomli"
@@ -2473,4 +2442,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "9ae0543ef9903556ff82b7e8b0504c94f175833295264c19621f80522f499716"
+content-hash = "c243a0882bb1844217e58ed0d45e948f3afbcb2bb6e0c96f64604e8773f1f336"

@@ -27,8 +27,7 @@ pre-commit = "^4.1.0"
 black = "^26.10.1"
 pytest-asyncio = "^1.5.0"
 schemathesis = "^4.36.5"
-testcontainers = "^4.8.0"
-testcontainers-postgres = "^0.0.1rc1"
+testcontainers = {extras = ["postgres"], version = "^4.8.0"}
 httpx2 = "^2.18.1"
 
 
