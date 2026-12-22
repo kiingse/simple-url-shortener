@@ -86,13 +86,14 @@ class TestURLMappingService:
         assert added_mapping.original_url == original_url
         assert added_mapping.short_code == short_code
 
-    def test_create_short_code_method(self, service):
-        # Act
-        short_code = service._URLMappingService__create_short_code()
 
-        # Assert
-        assert isinstance(short_code, str)
-        assert len(short_code) == config.SHORT_CODE_LENGTH
+def test_create_short_code_method(service):
+    # Act
+    short_code = service._URLMappingService__create_short_code()
 
-        allowed_chars = set(string.ascii_letters + string.digits)
-        assert all(c in allowed_chars for c in short_code)
+    # Assert
+    assert isinstance(short_code, str)
+    assert len(short_code) == config.SHORT_CODE_LENGTH
+
+    allowed_chars = set(string.ascii_letters + string.digits)
+    assert all(c in allowed_chars for c in short_code)
